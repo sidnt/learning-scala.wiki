@@ -1,2 +1,5 @@
 ** Abstraction
 When I say something is abstract, I mean, that it is only partially defined.
+
+** References
+What is a reference?
